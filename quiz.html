@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive Kids Science Quiz — KidsWonderLabs</title>
+  <meta name="description" content="Take a fun, kid-friendly science, math, coding, and puzzle quiz on KidsWonderLabs with instant explanations, Science Ranks, and Lab Stars!">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="quiz">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">🏆 30 Kid-Friendly Questions · Earn Lab Stars</span>
+        <h1>Wonder Science <em>Quiz</em></h1>
+        <p>Pick your favorite science subject and level, answer cheerfully illustrated questions, and discover the cool science behind every answer!</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:8px;">
+      <div class="wrap">
+        <div class="quiz-box">
+          <!-- Setup Screen -->
+          <div id="quiz-setup-view">
+            <div style="text-align:center;margin-bottom:24px;">
+              <div style="font-size:3.5rem;margin-bottom:8px;">🧠✨</div>
+              <h2>Choose Your Quiz Adventure</h2>
+              <p id="quiz-best-score" class="badge badge-math" style="margin-top:10px;font-size:.9rem;">🏆 Best Quiz Score: 0%</p>
+            </div>
+
+            <div class="grid-2" style="margin-bottom:24px;">
+              <div class="field">
+                <label for="quiz-cat-select">1. Science Category</label>
+                <select id="quiz-cat-select">
+                  <option value="all">🌈 All Categories Mix</option>
+                  <option value="chemistry">🧪 Chemistry</option>
+                  <option value="physics">🚀 Physics</option>
+                  <option value="biology">🌱 Biology</option>
+                  <option value="math">🔢 Math</option>
+                  <option value="coding">🤖 Coding</option>
+                  <option value="puzzle">🧩 Puzzle &amp; Logic</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="quiz-diff-select">2. Difficulty Level</label>
+                <select id="quiz-diff-select">
+                  <option value="all">⭐ All Levels Mix</option>
+                  <option value="easy">🌱 Explorer (Ages 4–6)</option>
+                  <option value="medium">🚀 Junior Scientist (Ages 7–8)</option>
+                  <option value="hard">🪐 Lab Master (Ages 9–10)</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="text-align:center;">
+              <button id="quiz-start-btn" class="btn btn-coral">🚀 Start Science Quiz!</button>
+            </div>
+          </div>
+
+          <!-- Active Play Screen -->
+          <div id="quiz-play-view" style="display:none;">
+            <div style="display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:.95rem;">
+              <span id="quiz-progress-text">Question 1 of 8</span>
+              <span id="quiz-score-live" class="badge badge-math">⭐ Correct: 0</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="quiz-progress-fill" style="width:12%;"></div>
+            </div>
+
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+              <span id="quiz-q-badge" class="badge badge-chemistry">🧪 Chemistry</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:14px;">
+              <span id="quiz-q-emoji" style="font-size:2.6rem;">🌋</span>
+              <h2 id="quiz-q-text" style="font-size:1.45rem;margin:0;"></h2>
+            </div>
+
+            <div class="quiz-options" id="quiz-options-list"></div>
+
+            <div id="quiz-feedback-box" style="display:none;padding:16px 18px;border-radius:16px;margin-bottom:18px;"></div>
+
+            <div style="text-align:right;">
+              <button id="quiz-next-btn" class="btn" style="display:none;">Next Question →</button>
+            </div>
+          </div>
+
+          <!-- Result Screen -->
+          <div id="quiz-result-view" style="display:none;text-align:center;">
+            <div style="font-size:4.2rem;margin-bottom:8px;">🎉🏆🎉</div>
+            <span id="quiz-res-stars" class="badge badge-math" style="font-size:.95rem;margin-bottom:12px;">+10 Lab Stars!</span>
+            <h2 id="quiz-res-rank">🏆 Grand Wonder Scientist</h2>
+            <p id="quiz-res-score" style="font-size:1.3rem;font-weight:800;color:var(--violet);margin:10px 0;"></p>
+            <p id="quiz-res-msg" style="color:var(--ink-soft);max-width:480px;margin:0 auto 24px;"></p>
+            <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+              <button id="quiz-retry-btn" class="btn btn-coral">🔄 Play Another Quiz</button>
+              <a class="btn btn-mint" href="games.html">🎮 Play HTML5 Games</a>
+              <a class="btn btn-white" href="experiments.html">🧪 Try an Experiment</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/data/quiz-data.js"></script>
+  <script src="js/pages/quiz.js"></script>
+</body>
+</html>

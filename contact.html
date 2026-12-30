@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us — KidsWonderLabs</title>
+  <meta name="description" content="Contact KidsWonderLabs for experiment suggestions, parent questions, school STEM resources, or feedback on our HTML5 games and mobile apps.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">✉️ Say Hello to Our Lab Team</span>
+        <h1>Contact <em>KidsWonderLabs</em></h1>
+        <p>Parents, teachers, and curious families—send us experiment suggestions, game feedback, or classroom questions!</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:8px;">
+      <div class="wrap">
+        <div class="grid-2" style="align-items:start;gap:28px;">
+          <!-- Contact Form Card -->
+          <div class="card" style="padding:28px;">
+            <h2 style="font-size:1.55rem;margin-bottom:6px;">Send Us a Message</h2>
+            <p style="margin-bottom:18px;">Kids: please ask a parent or teacher to help before sending a message!</p>
+
+            <form id="contact-form" class="form-grid" novalidate>
+              <div class="field" id="field-name">
+                <label for="c-name">Your Name (Parent / Teacher)</label>
+                <input id="c-name" name="name" type="text" placeholder="e.g., Maya Patel" required>
+                <span class="error-msg">Please enter your name (at least 2 characters).</span>
+              </div>
+
+              <div class="field" id="field-email">
+                <label for="c-email">Email Address</label>
+                <input id="c-email" name="email" type="email" placeholder="you@example.com" required>
+                <span class="error-msg">Please enter a valid email address.</span>
+              </div>
+
+              <div class="field">
+                <label for="c-topic">What is this about?</label>
+                <select id="c-topic" name="topic">
+                  <option value="Experiment Suggestion">🧪 Suggest a New Experiment</option>
+                  <option value="HTML5 Game Feedback">🎮 HTML5 Game Feedback</option>
+                  <option value="Parent or Teacher Question">🎒 Parent / Teacher Question</option>
+                  <option value="Mobile App Inquiry">📱 KidsWonderLabs Mobile App</option>
+                  <option value="Bug Report">🐞 Report an Issue</option>
+                </select>
+              </div>
+
+              <div class="field" id="field-message">
+                <label for="c-message">Message</label>
+                <textarea id="c-message" name="message" rows="5" placeholder="Tell us your idea, question, or feedback..." required></textarea>
+                <span class="error-msg">Please write a message of at least 10 characters.</span>
+              </div>
+
+              <button type="submit" class="btn btn-coral">🚀 Send Message</button>
+            </form>
+
+            <!-- Friendly Confirmation Card -->
+            <div id="contact-success" style="display:none;text-align:center;padding:24px 10px;">
+              <div style="font-size:3.5rem;margin-bottom:8px;">🎉📬</div>
+              <h3>Thanks for reaching out!</h3>
+              <p style="margin:10px 0 20px;">
+                Your message is validated and ready! Since this site runs purely statically with zero trackers, you can also send it directly via your email app below:
+              </p>
+              <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+                <a id="contact-mailto-fallback" class="btn btn-mint btn-sm" href="mailto:hello@kidswonderlabs.com">📧 Open in Email App</a>
+                <button id="contact-send-another" class="btn btn-white btn-sm">Write Another Note</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Side Info & FAQ -->
+          <div style="display:grid;gap:20px;">
+            <div class="card" style="background:var(--pastel-lavender);">
+              <h3>🌟 Connect With KidsWonderLabs</h3>
+              <p style="margin:8px 0 14px;">Watch video demos, gameplay trailers, and new kids science updates on our official channels:</p>
+              <ul class="nice-list" style="margin-bottom:14px;">
+                <li><strong>Website:</strong> https://www.kidswonderlabs.com/</li>
+                <li><strong>YouTube:</strong> <a href="https://www.youtube.com/@KidsWonderLabs" target="_blank" rel="noopener noreferrer" style="color:var(--violet);font-weight:800;">@KidsWonderLabs</a></li>
+                <li><strong>Email:</strong> hello@kidswonderlabs.com</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 style="margin-bottom:12px;">❓ Frequently Asked Questions</h3>
+              <details class="faq-item" open>
+                <summary>Are all HTML5 games and experiments free?</summary>
+                <p>Yes! All 6 HTML5 STEM games, 18 experiments, 24 fun facts, and interactive quizzes on this site are 100% free and ad-free.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Do you collect personal data from kids?</summary>
+                <p>No! We never require accounts or track children. Your Lab Stars, favorite facts, and completed experiments are saved privately on your own device using local browser storage.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Are the at-home experiments safe for younger children?</summary>
+                <p>We design at-home labs around gentle household items and list clear Safety Precautions on every single page. Adult supervision is always recommended for ages Pre-K to Grade 4.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Can teachers use KidsWonderLabs in class?</summary>
+                <p>Absolutely! Teachers and homeschoolers are warmly welcome to play the HTML5 games on smartboards or tablets and print/share experiment checklists.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/pages/contact.js"></script>
+</body>
+</html>

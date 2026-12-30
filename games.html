@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Playable HTML5 Science &amp; STEM Games — KidsWonderLabs</title>
+  <meta name="description" content="Play 6 free, ad-free HTML5 STEM games right on KidsWonderLabs: Chemistry, Physics, Biology, Math, Coding, and Puzzle games with full instructions and kid-safe guidelines.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="games">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">🕹 6 Playable HTML5 Games · 100% Free &amp; Ad-Free</span>
+        <h1>HTML5 Science <em>Game Arcade</em></h1>
+        <p>Play Chemistry, Physics, Biology, Math, Coding, and Puzzle games right in your browser—every game comes with clear instructions and kid-friendly safety precautions!</p>
+      </div>
+    </section>
+
+    <section class="section" id="game-stage-section" style="padding-top:8px;">
+      <div class="wrap">
+        <!-- Category Filter Pills -->
+        <div class="pill-bar" id="game-category-pills">
+          <button class="filter-pill active" data-cat="all">🌈 All Games (6)</button>
+          <button class="filter-pill" data-cat="chemistry">🧪 Chemistry Games</button>
+          <button class="filter-pill" data-cat="physics">🚀 Physics Games</button>
+          <button class="filter-pill" data-cat="biology">🌱 Biology Games</button>
+          <button class="filter-pill" data-cat="math">🔢 Math Games</button>
+          <button class="filter-pill" data-cat="coding">🤖 Coding Games</button>
+          <button class="filter-pill" data-cat="puzzle">🧩 Puzzle Games</button>
+        </div>
+
+        <!-- Active Playable HTML5 Game Stage -->
+        <div class="game-shell">
+          <div class="game-topbar">
+            <div>
+              <span id="stage-game-badge" class="badge badge-chemistry" style="margin-bottom:6px;">🧪 Chemistry Game</span>
+              <h2 id="stage-game-title" style="margin:0;">🧪 Potion Lab Mixer</h2>
+            </div>
+            <div class="game-controls-bar">
+              <button id="btn-sound-toggle" class="btn btn-white btn-sm">🔊 Sound: ON</button>
+              <button id="btn-game-restart" class="btn btn-sun btn-sm">↺ Restart Game</button>
+            </div>
+          </div>
+
+          <div class="game-stage-wrap" id="game-stage-mount"></div>
+
+          <!-- Game Description, Instructions & Safety Precautions -->
+          <div class="game-meta-grid">
+            <div class="meta-panel">
+              <h4>📖 About This Game</h4>
+              <p id="stage-game-desc" style="color:var(--ink-soft);font-size:.94rem;"></p>
+            </div>
+            <div class="meta-panel" style="background:var(--pastel-mint);">
+              <h4>🎯 How to Play (Instructions)</h4>
+              <ol id="stage-game-instructions" class="nice-list"></ol>
+            </div>
+            <div class="safety-box">
+              <h4>🦺 Safety Precautions</h4>
+              <ul id="stage-game-safety"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All 6 HTML5 Game Cards -->
+    <section class="section section-white">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">🌟 Choose Another Game</span>
+          <h2>All 6 STEM Game Categories</h2>
+          <p>Tap any game card below to load it onto the playable HTML5 stage above!</p>
+        </div>
+        <div class="grid-3" id="games-catalog-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/games/chemistry-game.js"></script>
+  <script src="js/games/physics-game.js"></script>
+  <script src="js/games/biology-game.js"></script>
+  <script src="js/games/math-game.js"></script>
+  <script src="js/games/coding-game.js"></script>
+  <script src="js/games/puzzle-game.js"></script>
+  <script src="js/games/games-hub.js"></script>
+</body>
+</html>

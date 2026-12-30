@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab Experiments &amp; Science at Home — KidsWonderLabs</title>
+  <meta name="description" content="18 fun, safe science lab experiments for kids at home across Chemistry, Physics, Biology, Math, Coding, and Puzzles—each with video, materials, and safety precautions.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="experiments">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">🧪 18 Hands-On Labs · Video + Materials + Safety</span>
+        <h1>Lab Experiments &amp; <em>Science at Home</em></h1>
+        <p>Pick a category below to explore step-by-step kids science experiments with checkable supplies lists, safety precautions, and video demos linked to <a href="https://www.youtube.com/@KidsWonderLabs" target="_blank" rel="noopener noreferrer" style="color:var(--violet);font-weight:800;">@KidsWonderLabs</a>!</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:10px;">
+      <div class="wrap">
+        <!-- Category Pills -->
+        <div class="pill-bar" id="exp-category-pills" role="tablist" aria-label="Experiment categories">
+          <button class="filter-pill active" data-cat="all">🌈 All Categories</button>
+          <button class="filter-pill" data-cat="chemistry">🧪 Chemistry</button>
+          <button class="filter-pill" data-cat="physics">🚀 Physics</button>
+          <button class="filter-pill" data-cat="biology">🌱 Biology</button>
+          <button class="filter-pill" data-cat="math">🔢 Math</button>
+          <button class="filter-pill" data-cat="coding">🤖 Coding</button>
+          <button class="filter-pill" data-cat="puzzle">🧩 Puzzle</button>
+        </div>
+
+        <!-- Toolbar: Search + All vs At-Home toggle -->
+        <div class="toolbar">
+          <input type="search" id="exp-search" class="search-input" placeholder="🔍 Search experiments or ingredients (e.g., volcano, magnet, balloon, bean)...">
+          <div class="toggle-group" role="group" aria-label="Filter by location">
+            <button class="toggle-btn active" data-scope="all">🔬 All Lab Experiments</button>
+            <button class="toggle-btn" data-scope="home">🏠 Try at Home</button>
+          </div>
+          <span id="exp-count-label" style="font-weight:800;font-size:.9rem;color:var(--ink-muted);">Showing 18 experiments</span>
+        </div>
+
+        <!-- Experiments Grid -->
+        <div class="grid-3" id="experiments-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Experiment Detail Modal -->
+  <div class="modal-backdrop" id="exp-modal" role="dialog" aria-modal="true" aria-label="Experiment Lab Details">
+    <div class="modal-sheet">
+      <button class="modal-close" id="exp-modal-close" aria-label="Close experiment details">✕</button>
+      <div id="exp-modal-body"></div>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/data/experiments-data.js"></script>
+  <script src="js/pages/experiments.js"></script>
+</body>
+</html>

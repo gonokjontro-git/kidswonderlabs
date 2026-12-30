@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wonder Science &amp; Parenting Blog — KidsWonderLabs</title>
+  <meta name="description" content="Practical guides for parents and teachers: setting up kitchen science labs, safety rules for kids, unplugged coding, and playful STEM tips.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="blog">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">📖 Wonder Blog · Ideas for Home &amp; Classroom</span>
+        <h1>Science Tips, Play Guides &amp; <em>Stories</em></h1>
+        <p>Helpful, jargon-free articles for parents, homeschoolers, and teachers who want to make STEM joyful and stress-free!</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:8px;">
+      <div class="wrap">
+        <div class="pill-bar" id="blog-category-pills">
+          <button class="filter-pill active" data-cat="all">🌈 All Articles</button>
+          <button class="filter-pill" data-cat="Home Experiments">🧪 Home Experiments</button>
+          <button class="filter-pill" data-cat="STEM Play">🎮 STEM Play</button>
+          <button class="filter-pill" data-cat="Learning Tips">💡 Learning Tips</button>
+          <button class="filter-pill" data-cat="Safety Guides">🦺 Safety Guides</button>
+        </div>
+
+        <div class="grid-3" id="blog-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full Article Reader Modal -->
+  <div class="modal-backdrop" id="blog-modal" role="dialog" aria-modal="true" aria-label="Blog Article Reader">
+    <div class="modal-sheet">
+      <button class="modal-close" id="blog-modal-close" aria-label="Close article">✕</button>
+      <div id="blog-modal-body"></div>
+    </div>
+  </div>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/data/blog-data.js"></script>
+  <script src="js/pages/blog.js"></script>
+</body>
+</html>

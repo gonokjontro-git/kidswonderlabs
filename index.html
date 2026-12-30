@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KidsWonderLabs — Kids Science Experiments, HTML5 Games &amp; Fun Facts</title>
+  <meta name="description" content="KidsWonderLabs: kid-friendly science lab experiments, experiments at home, playable HTML5 STEM games, fun facts, and interactive quizzes for Pre-K to Grade 4.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Hero Section (Preserves original kidswonderlabs.com warmth & blobs) -->
+    <section>
+      <div class="wrap hero">
+        <div>
+          <span class="eyebrow">🔬 Pre-K to Grade 4 · Safe STEM Playground</span>
+          <h1>Where little minds <em>wonder</em>, experiment, play &amp; learn.</h1>
+          <p class="lead">
+            Explore exciting hands-on lab experiments, safe science experiments at home, mind-blowing fun facts, interactive quizzes, and 6 playable HTML5 STEM games—bright, ad-free, and easy on young eyes!
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="games.html">🎮 Play HTML5 Games</a>
+            <a class="btn btn-coral" href="experiments.html">🧪 Explore Experiments</a>
+            <a class="btn btn-white" href="quiz.html">🏆 Take a Quiz</a>
+          </div>
+          <div class="tags">
+            <span class="tag">🧪 Chemistry</span>
+            <span class="tag">🚀 Physics</span>
+            <span class="tag">🌱 Biology</span>
+            <span class="tag">🔢 Math</span>
+            <span class="tag">🤖 Coding</span>
+            <span class="tag">🧩 Puzzles</span>
+          </div>
+        </div>
+        <div class="art" aria-hidden="true">
+          <div class="blob b1">🧪</div>
+          <div class="blob b2">🔭</div>
+          <div class="blob b3">🚀</div>
+          <div class="blob b4">🧩</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore by Category -->
+    <section class="section section-white">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">🌈 6 Wonder Categories</span>
+          <h2>Pick your favorite science adventure</h2>
+          <p>Every category has hands-on experiments with materials, videos &amp; safety guides—plus its very own playable HTML5 game!</p>
+        </div>
+        <div class="grid-6">
+          <a class="cat-tile" href="experiments.html?cat=chemistry">
+            <div class="ic" style="background:var(--cat-chemistry-bg);">🧪</div>
+            <strong>Chemistry</strong>
+            <small>3 Labs + Game</small>
+          </a>
+          <a class="cat-tile" href="experiments.html?cat=physics">
+            <div class="ic" style="background:var(--cat-physics-bg);">🚀</div>
+            <strong>Physics</strong>
+            <small>3 Labs + Game</small>
+          </a>
+          <a class="cat-tile" href="experiments.html?cat=biology">
+            <div class="ic" style="background:var(--cat-biology-bg);">🌱</div>
+            <strong>Biology</strong>
+            <small>3 Labs + Game</small>
+          </a>
+          <a class="cat-tile" href="experiments.html?cat=math">
+            <div class="ic" style="background:var(--cat-math-bg);">🔢</div>
+            <strong>Math</strong>
+            <small>3 Labs + Game</small>
+          </a>
+          <a class="cat-tile" href="experiments.html?cat=coding">
+            <div class="ic" style="background:var(--cat-coding-bg);">🤖</div>
+            <strong>Coding</strong>
+            <small>3 Labs + Game</small>
+          </a>
+          <a class="cat-tile" href="experiments.html?cat=puzzle">
+            <div class="ic" style="background:var(--cat-puzzle-bg);">🧩</div>
+            <strong>Puzzle</strong>
+            <small>3 Labs + Game</small>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Highlighted HTML5 Games -->
+    <section class="section section-soft" id="highlighted-games">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">🎮 Play Right in Your Browser</span>
+          <h2>Highlighted HTML5 <em>Science Games</em></h2>
+          <p>No downloads, no ads—just click and play! Each game includes kid-friendly instructions and safety tips.</p>
+        </div>
+        <div class="grid-3" id="home-featured-games"></div>
+        <div style="text-align:center;margin-top:30px;">
+          <a class="btn btn-coral" href="games.html">🕹 Open Full HTML5 Game Arcade →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Lab Experiments & Science at Home -->
+    <section class="section section-white" id="home-experiments">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">🏠 Lab &amp; At-Home Science</span>
+          <h2>Try safe science experiments at home</h2>
+          <p>Step-by-step guides with video demos from <a href="https://www.youtube.com/@KidsWonderLabs" target="_blank" rel="noopener noreferrer" style="color:var(--violet);font-weight:800;">@KidsWonderLabs</a>, checkable materials lists, and kid-safe precautions.</p>
+        </div>
+        <div class="grid-3" id="home-featured-experiments"></div>
+        <div style="text-align:center;margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+          <a class="btn" href="experiments.html">🔬 See All 18 Lab Experiments</a>
+          <a class="btn btn-sun" href="experiments.html?home=1">🏠 Filter: Try at Home Only</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Science Fact Learning & Interactive Fun Fact Spinner -->
+    <section class="section">
+      <div class="wrap">
+        <div class="fact-spotlight">
+          <div>
+            <span class="badge" style="background:rgba(255,255,255,0.2);color:#fff;">✨ Instant Wonder Fact</span>
+            <p id="home-fact-text">Loading a mind-blowing science fact...</p>
+            <div id="home-fact-why" style="margin-top:8px;opacity:.92;font-size:.98rem;"></div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;">
+              <button id="home-fact-spin" class="btn btn-sun btn-sm">🎲 Spin Another Fun Fact!</button>
+              <a class="btn btn-white btn-sm" href="facts.html">📚 Explore All Science Facts</a>
+            </div>
+          </div>
+          <div id="home-fact-emoji" style="font-size:5.2rem;line-height:1;">🐙</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz & Blog Preview -->
+    <section class="section section-white">
+      <div class="wrap">
+        <div class="grid-2" style="margin-bottom:52px;align-items:center;background:var(--pastel-mint);border-radius:var(--radius-lg);padding:34px;">
+          <div>
+            <span class="eyebrow">🏆 Interactive Science Quiz</span>
+            <h2>Ready to test your brainpower?</h2>
+            <p style="color:var(--ink-soft);margin-top:10px;">
+              Pick a category—Chemistry, Physics, Biology, Math, Coding, or Puzzles—answer fun illustrated questions, learn the "Why?", and earn your Science Rank &amp; Lab Stars!
+            </p>
+            <div style="margin-top:20px;">
+              <a class="btn btn-mint" href="quiz.html">🚀 Start the Science Quiz</a>
+            </div>
+          </div>
+          <div style="text-align:center;font-size:4.4rem;line-height:1.2;" aria-hidden="true">
+            🧠 ✨ 🏆<br>
+            <span style="font-size:1rem;font-weight:800;color:var(--mint-dark);">30+ Kid-Friendly Questions · Instant Explanations</span>
+          </div>
+        </div>
+
+        <div class="section-head">
+          <span class="eyebrow">📖 Wonder Blog</span>
+          <h2>Parent &amp; teacher STEM guides</h2>
+          <p>Simple tips for safe home labs, playful math habits, and screen-smart learning.</p>
+        </div>
+        <div class="grid-3" id="home-blog-grid"></div>
+        <div style="text-align:center;margin-top:26px;">
+          <a class="btn btn-white" href="blog.html">Read All Blog Articles →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preserved Mobile App & Promise to Parents Band from Original Site -->
+    <section class="section" id="apps">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">📱 KidsWonderLabs App &amp; Promise</span>
+          <h2>Our promise to parents &amp; teachers</h2>
+          <p>Alongside this free web lab, our offline mobile learning app brings Pip the Colorful Panda's math &amp; science adventures anywhere.</p>
+        </div>
+        <div class="promise">
+          <div><b>📴</b>Works fully offline</div>
+          <div><b>🚫</b>No ads, ever</div>
+          <div><b>🔒</b>No personal data collected</div>
+          <div><b>🎒</b>Pre-K to Grade 4</div>
+        </div>
+        <div style="text-align:center;margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+          <a class="btn" href="https://www.youtube.com/@KidsWonderLabs" target="_blank" rel="noopener noreferrer">▶ Watch @KidsWonderLabs on YouTube</a>
+          <a class="btn btn-white" href="about.html">🐼 Meet Pip &amp; Our Story</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/data/experiments-data.js"></script>
+  <script src="js/data/facts-data.js"></script>
+  <script src="js/data/blog-data.js"></script>
+  <script src="js/games/games-hub.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

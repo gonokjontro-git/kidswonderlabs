@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Science Fact Learning &amp; Fun Facts — KidsWonderLabs</title>
+  <meta name="description" content="Kid-friendly science fact learning modules and 24 awesome fun facts with voice read-aloud and 'Why?' explanations for curious kids.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔬</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="facts">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="eyebrow">🌍 Science Fact Learning &amp; Fun Facts</span>
+        <h1>Discover Amazing <em>Science Facts</em></h1>
+        <p>Learn big science ideas in bite-sized steps, explore Wonder Words, and tap the speaker icon to hear Fun Facts read aloud!</p>
+      </div>
+    </section>
+
+    <!-- Spotlight Random Fact Generator -->
+    <section class="section" style="padding-top:6px;">
+      <div class="wrap">
+        <div class="fact-spotlight">
+          <div>
+            <span class="badge" style="background:rgba(255,255,255,0.22);color:#fff;">🎲 Wonder Fact Machine</span>
+            <p id="spot-text">Loading...</p>
+            <div id="spot-why" style="margin-top:8px;opacity:.92;font-size:.98rem;"></div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px;">
+              <button id="btn-random-fact" class="btn btn-sun btn-sm">✨ Surprise Me!</button>
+              <button id="btn-speak-fact" class="btn btn-white btn-sm">🔊 Read Fact Aloud</button>
+            </div>
+          </div>
+          <div id="spot-emoji" style="font-size:5.2rem;line-height:1;">🪐</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Structured Science Fact Learning Modules -->
+    <section class="section section-white" id="science-learning">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">📚 Science Fact Learning</span>
+          <h2>Mini Science Lessons for Young Explorers</h2>
+          <p>Clear explanations, Wonder Vocabulary words, and direct links to matching experiments and games.</p>
+        </div>
+        <div class="grid-3" id="science-topics-grid"></div>
+      </div>
+    </section>
+
+    <!-- 24 Fun Facts Explorer -->
+    <section class="section" id="fun-facts">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">💡 Did You Know?</span>
+          <h2>24 Mind-Blowing <em>Fun Facts</em></h2>
+          <p>Filter by topic, tap "WHY!" to uncover the secret science, or save your favorites with ❤️.</p>
+        </div>
+
+        <div class="pill-bar" id="facts-category-pills">
+          <button class="filter-pill active" data-cat="all">🌈 All Facts</button>
+          <button class="filter-pill" data-cat="biology">🌱 Biology</button>
+          <button class="filter-pill" data-cat="physics">🚀 Physics &amp; Space</button>
+          <button class="filter-pill" data-cat="chemistry">🧪 Chemistry</button>
+          <button class="filter-pill" data-cat="math">🔢 Math</button>
+          <button class="filter-pill" data-cat="coding">🤖 Coding</button>
+          <button class="filter-pill" data-cat="puzzle">🧩 Puzzle</button>
+          <button class="filter-pill" data-cat="favorites">❤️ My Favorites</button>
+        </div>
+
+        <div class="grid-3" id="fun-facts-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/data/facts-data.js"></script>
+  <script src="js/pages/facts.js"></script>
+</body>
+</html>
