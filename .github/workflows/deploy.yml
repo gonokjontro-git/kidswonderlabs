@@ -1,12 +1,13 @@
 name: Deploy KidsWonderLabs to cPanel
 
+# stage branch -> https://sg.kidswonderlabs.com/
+# main branch  -> https://www.kidswonderlabs.com/
 on:
   push:
-    branches: [main]
-  workflow_dispatch:
+    branches: [main, stage]
 
 concurrency:
-  group: production-deploy
+  group: deploy-${{ github.ref_name }}
   cancel-in-progress: false
 
 permissions:
@@ -15,6 +16,8 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      SITE_URL: ${{ github.ref_name == 'main' && 'https://www.kidswonderlabs.com/' || 'https://sg.kidswonderlabs.com/' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -24,12 +27,17 @@ jobs:
             node --check "$f"
           done
 
+      - name: Keep stage out of search engines
+        if: github.ref_name == 'stage'
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > robots.txt
+
       - name: Upload over FTPS (changed files only)
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
-          password: ${{ secrets.FTP_PASSWORD }}
+          username: ${{ github.ref_name == 'main' && secrets.FTP_USERNAME || secrets.STAGE_FTP_USERNAME }}
+          password: ${{ github.ref_name == 'main' && secrets.FTP_PASSWORD || secrets.STAGE_FTP_PASSWORD }}
           protocol: ftps
           local-dir: ./
           server-dir: ./
@@ -43,4 +51,4 @@ jobs:
             README.md
 
       - name: Check the site responds
-        run: test "$(curl -sL -o /dev/null -w '%{http_code}' https://www.kidswonderlabs.com/)" = 200
+        run: test "$(curl -sL -o /dev/null -w '%{http_code}' "$SITE_URL")" = 200
